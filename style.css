@@ -1,0 +1,44 @@
+body{
+    background-color: #dcdcdc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.folha{
+    background: white;
+    width: 900px; 
+    min-height: 1200px; 
+    margin: 40px auto;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.info{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info h1{
+    margin-bottom: 10px;
+}
+
+.objetivo, .formacao, .habilidades, .projetos, .interpessoais{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+p{
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    padding-left: 0;
+    margin-left: 0;
+    list-style-position: inside;
+}
